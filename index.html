@@ -95,7 +95,6 @@
     .dates { display: flex; flex-wrap: wrap; gap: .55rem; }
     .dates label { display: grid; gap: .3rem; font-size: .8rem; }
     .dates input { padding: .45rem; border: 1px solid var(--edge); border-radius: .4rem; color: var(--ink); background: white; }
-    .date-note { font-size: .8rem; margin: .45rem 0 0; }
     .tuning { animation: tune .2s ease-out; }
     @keyframes tune { from { filter: brightness(1.28); } to { filter: brightness(1); } }
     @media (max-width: 40rem) {
@@ -135,9 +134,9 @@
         <fieldset>
           <legend>网页语言</legend>
           <div class="segments">
-            <label><input type="radio" name="language" value="both" checked><span>中英都有</span></label>
-            <label><input type="radio" name="language" value="zh"><span>只中文</span></label>
-            <label><input type="radio" name="language" value="en"><span>只英文</span></label>
+            <label><input type="radio" name="language" value="both" checked><span>中文&amp;English</span></label>
+            <label><input type="radio" name="language" value="zh"><span>中文</span></label>
+            <label><input type="radio" name="language" value="en"><span>English</span></label>
           </div>
         </fieldset>
         <fieldset>
@@ -146,7 +145,6 @@
             <label>开始日期<input id="from" type="date"></label>
             <label>结束日期<input id="until" type="date"></label>
           </div>
-          <p class="date-note">留空时在生日到今天之间随机抽取。</p>
         </fieldset>
       </div>
     </details>
@@ -331,7 +329,7 @@
         title.textContent = result.host;
         host.textContent = result.language === "zh" ? "中文" : "英文";
         previousArchive = result.archive;
-        status.textContent = "快照将在新标签页打开";
+        status.textContent = "";
         stay.href = result.archive;
         stay.removeAttribute("aria-disabled");
         screen.classList.remove("tuning");
