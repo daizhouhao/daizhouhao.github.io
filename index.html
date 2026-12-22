@@ -1,1 +1,274 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>过去的互联网摄影机</title>
+  <style>
+    :root {
+      --ink: #252246;
+      --paper: #f3f1fc;
+      --case: #dcd6f3;
+      --edge: #71688e;
+      --screen: #26224d;
+      --light: #f8edbb;
+      font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { max-width: 62rem; margin: auto; padding: clamp(2rem, 6vw, 5rem) 1rem 2rem; }
+    header { margin: 0 0 2rem; }
+    h1 { font-size: clamp(1.75rem, 5.2vw, 3.8rem); margin: 0 0 .6rem; letter-spacing: -.045em; }
+    header p { margin: 0; line-height: 1.65; }
+    .camera {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(12rem, 26%);
+      gap: clamp(1rem, 3vw, 2rem);
+      padding: clamp(1rem, 3vw, 2rem);
+      background: var(--case);
+      border: 1px solid var(--edge);
+      border-radius: 1.7rem;
+      box-shadow: 0 .5rem 0 #a9a0c4, 0 .55rem 0 1px var(--edge);
+    }
+    .screen {
+      min-height: 22rem;
+      padding: clamp(1.15rem, 4vw, 2.5rem);
+      display: grid;
+      align-content: space-between;
+      gap: 2rem;
+      color: var(--light);
+      background: var(--screen);
+      border: .42rem solid #8175a5;
+      border-radius: 1.4rem;
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+    }
+    .screen::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background: repeating-linear-gradient(transparent 0 3px, #0b082540 3px 4px);
+      pointer-events: none;
+    }
+    time, .host, select { font-family: Consolas, "Courier New", monospace; }
+    time { font-size: 1.05rem; letter-spacing: .08em; }
+    h2 { font-size: clamp(1.65rem, 4.5vw, 3.4rem); line-height: 1.1; margin: 0 0 .7rem; overflow-wrap: anywhere; }
+    .description { max-width: 28em; margin: 0; line-height: 1.65; color: #f1e8ff; }
+    .host { color: #f1e8ff; overflow-wrap: anywhere; }
+    .controls { display: grid; align-content: center; gap: .85rem; }
+    .controls label { font-size: .9rem; font-weight: 700; }
+    select, button, .stay {
+      width: 100%;
+      min-height: 3.05rem;
+      padding: .6rem .9rem;
+      font-size: 1rem;
+      border: 1px solid var(--edge);
+      border-radius: .55rem;
+      cursor: pointer;
+      color: var(--ink);
+      background: #f7f4ff;
+    }
+    select { font-size: 1.55rem; font-weight: 700; margin-bottom: .65rem; }
+    button, .stay { font-family: inherit; font-weight: 700; text-align: center; }
+    .stay { display: grid; place-items: center; background: var(--light); text-decoration: none; }
+    button:hover:not(:disabled), .stay:hover { border-color: var(--ink); background: #fff; }
+    button:disabled { opacity: .55; cursor: default; }
+    :focus-visible { outline: .19rem solid #5844a7; outline-offset: .2rem; }
+    .stay[aria-disabled="true"] { opacity: .55; cursor: default; }
+    .status { min-height: 1.4em; margin: 0; font-size: .8rem; line-height: 1.4; }
+    footer { margin-top: 1.6rem; font-size: .82rem; }
+    footer a { color: inherit; text-underline-offset: .2em; }
+    .tuning { animation: tune .2s ease-out; }
+    @keyframes tune { from { filter: brightness(1.28); } to { filter: brightness(1); } }
+    @media (max-width: 40rem) {
+      .camera { grid-template-columns: 1fr; }
+      .screen { min-height: 17rem; }
+      .controls { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .controls label, select, .status { grid-column: 1 / -1; }
+      select { margin: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) { .tuning { animation: none; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>过去的互联网摄影机</h1>
+      <p>从 2007 年 1 月 11 日到今天。</p>
+    </header>
+    <noscript>启用 JavaScript 后可以随机探索旧网页。</noscript>
+    <section class="camera" aria-label="网页摄影机" hidden style="display: none">
+      <article class="screen" aria-live="polite" aria-atomic="true">
+        <time id="date"></time>
+        <div>
+          <h2 id="title"></h2>
+          <p class="description" id="description"></p>
+        </div>
+        <span class="host" id="host"></span>
+      </article>
+      <div class="controls">
+        <label for="year">存档年份</label>
+        <select id="year"></select>
+        <button type="button" id="next">再来一个</button>
+        <a class="stay" id="stay" target="_blank" rel="noopener noreferrer" aria-label="留在这里，在新标签页打开原始快照">留在这里 ↗</a>
+        <p class="status" id="status" role="status"></p>
+      </div>
+    </section>
+    <footer>外链来自 <a href="https://en.wikipedia.org/wiki/Special:Random" target="_blank" rel="noopener noreferrer">维基百科随机条目 ↗</a>，快照来自 <a href="https://web.archive.org/">Wayback Machine</a>。</footer>
+  </main>
+  <script>
+    const birthday = "2007-01-11";
+    const now = new Date();
+    const today = [now.getFullYear(), now.getMonth() + 1, now.getDate()]
+      .map(part => String(part).padStart(2, "0")).join("-");
+    const camera = document.querySelector(".camera");
+    const screen = document.querySelector(".screen");
+    const year = document.querySelector("#year");
+    const next = document.querySelector("#next");
+    const stay = document.querySelector("#stay");
+    const date = document.querySelector("#date");
+    const status = document.querySelector("#status");
+    const title = document.querySelector("#title");
+    const description = document.querySelector("#description");
+    const host = document.querySelector("#host");
+    const wiki = "https://en.wikipedia.org/w/api.php";
+    const availability = "https://archive.org/wayback/available";
+    let activeSearch;
 
+    for (let value = 2007; value <= now.getFullYear(); value++) {
+      year.add(new Option(value, value));
+    }
+
+    function readCapture(raw, start, end) {
+      const match = /^https?:\/\/web\.archive\.org\/web\/(\d{4})(\d{2})(\d{2})\d{6}\/(https?:\/\/.+)$/i.exec(raw);
+      if (!match) return null;
+      const captureDate = match.slice(1, 4).join("-");
+      if (captureDate < start || captureDate > end) return null;
+      const original = new URL(match[4]);
+      if (/\.(pdf|zip|exe|docx?|xlsx?|png|jpe?g|mp[34])$/i.test(original.pathname)) return null;
+      return {
+        date: captureDate,
+        host: original.hostname,
+        archive: raw.replace(/^http:/i, "https:")
+      };
+    }
+
+    async function getJson(endpoint, parameters, signal) {
+      const url = new URL(endpoint);
+      url.search = new URLSearchParams(parameters);
+      const response = await fetch(url, {
+        signal: AbortSignal.any([signal, AbortSignal.timeout(8000)]),
+        credentials: "omit"
+      });
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      const data = await response.json();
+      if (data.error) throw new Error(data.error.code);
+      return data;
+    }
+
+    async function discover(start, end, signal) {
+      const startMs = Date.parse(start);
+      const endMs = Date.parse(end);
+      const sampleDate = new Date(startMs + Math.random() * (endMs - startMs))
+        .toISOString().slice(0, 10).replaceAll("-", "");
+      for (let attempt = 0; attempt < 3; attempt++) {
+        const wikiData = await getJson(wiki, {
+          action: "query", generator: "random", grnnamespace: "0", grnlimit: "14",
+          prop: "extlinks", ellimit: "200", format: "json", formatversion: "2", origin: "*"
+        }, signal);
+        const candidates = new Map();
+        for (const page of wikiData.query?.pages ?? []) {
+          for (const link of page.extlinks ?? []) {
+            const entry = URL.canParse(link.url) ? new URL(link.url) : null;
+            if (!entry || !["http:", "https:"].includes(entry.protocol) || entry.username || entry.password) continue;
+            const archived = readCapture(entry.href, start, end);
+            if (archived) return archived;
+            if (entry.hostname === "web.archive.org") continue;
+            entry.hash = "";
+            if (!candidates.has(entry.hostname)) candidates.set(entry.hostname, entry);
+          }
+        }
+
+        // Try a mix of linked pages and site homepages. Older deep links are often missing.
+        const pool = [...candidates.values()];
+        const batch = [];
+        while (pool.length && batch.length < 6) {
+          batch.push(pool.splice(Math.floor(Math.random() * pool.length), 1)[0]);
+        }
+
+        const result = await Promise.allSettled(batch.map(async (entry, index) => {
+          const target = index % 2 ? entry.origin + "/" : entry.href;
+          const data = await getJson(availability, { url: target, timestamp: sampleDate }, signal);
+          const closest = data.archived_snapshots?.closest;
+          const capture = closest?.available && closest.status === "200"
+            ? readCapture(closest.url, start, end) : null;
+          return capture;
+        }));
+        for (const lookup of result) {
+          if (lookup.status === "fulfilled" && lookup.value) return lookup.value;
+        }
+        signal.throwIfAborted();
+        if (result.length && result.every(lookup => lookup.status === "rejected")) {
+          throw new Error("Wayback service unavailable");
+        }
+      }
+      return null;
+    }
+
+    async function showNext() {
+      activeSearch?.abort();
+      const search = new AbortController();
+      activeSearch = search;
+      const start = year.value === "2007" ? birthday : year.value + "-01-01";
+      const end = year.value === today.slice(0, 4) ? today : year.value + "-12-31";
+      next.disabled = true;
+      stay.removeAttribute("href");
+      stay.setAttribute("aria-disabled", "true");
+      date.textContent = "";
+      date.removeAttribute("datetime");
+      title.textContent = "正在寻找旧网页…";
+      description.textContent = "";
+      host.textContent = "";
+      status.textContent = "正在查找 " + year.value + " 年的快照";
+      try {
+        const result = await discover(start, end, search.signal);
+        if (search.signal.aborted) return;
+        if (!result) {
+          title.textContent = "这一轮没找到快照";
+          description.textContent = "点「再来一个」换一批网页，或试试别的年份。";
+          return;
+        }
+        date.dateTime = result.date;
+        date.textContent = result.date.replaceAll("-", ".");
+        title.textContent = result.host;
+        status.textContent = "快照将在新标签页打开";
+        stay.href = result.archive;
+        stay.removeAttribute("aria-disabled");
+        screen.classList.remove("tuning");
+        void screen.offsetWidth;
+        screen.classList.add("tuning");
+      } catch {
+        if (search.signal.aborted) return;
+        title.textContent = "存档查询暂时连不上";
+        description.textContent = "可以点「再来一个」重试，或直接去维基百科看随机条目。";
+      } finally {
+        if (!search.signal.aborted) {
+          next.disabled = false;
+          if (!stay.hasAttribute("href")) status.textContent = "";
+        }
+      }
+    }
+
+    year.addEventListener("change", showNext);
+    next.addEventListener("click", showNext);
+    camera.hidden = false;
+    camera.style.removeProperty("display");
+    showNext();
+  </script>
+</body>
+</html>
