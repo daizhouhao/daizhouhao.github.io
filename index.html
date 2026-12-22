@@ -55,14 +55,13 @@
       background: repeating-linear-gradient(transparent 0 3px, #0b082540 3px 4px);
       pointer-events: none;
     }
-    time, .host, select { font-family: Consolas, "Courier New", monospace; }
+    time, .host, input[type="date"] { font-family: Consolas, "Courier New", monospace; }
     time { font-size: 1.05rem; letter-spacing: .08em; }
     h2 { font-size: clamp(1.65rem, 4.5vw, 3.4rem); line-height: 1.1; margin: 0 0 .7rem; overflow-wrap: anywhere; }
     .description { max-width: 28em; margin: 0; line-height: 1.65; color: #f1e8ff; }
     .host { color: #f1e8ff; overflow-wrap: anywhere; }
     .controls { display: grid; align-content: center; gap: .85rem; }
-    .controls label { font-size: .9rem; font-weight: 700; }
-    select, button, .stay {
+    button, .stay {
       width: 100%;
       min-height: 3.05rem;
       padding: .6rem .9rem;
@@ -73,7 +72,6 @@
       color: var(--ink);
       background: #f7f4ff;
     }
-    select { font-size: 1.55rem; font-weight: 700; margin-bottom: .65rem; }
     button, .stay { font-family: inherit; font-weight: 700; text-align: center; }
     .stay { display: grid; place-items: center; background: var(--light); text-decoration: none; }
     button:hover:not(:disabled), .stay:hover { border-color: var(--ink); background: #fff; }
@@ -83,14 +81,28 @@
     .status { min-height: 1.4em; margin: 0; font-size: .8rem; line-height: 1.4; }
     footer { margin-top: 1.6rem; font-size: .82rem; }
     footer a { color: inherit; text-underline-offset: .2em; }
+    details { margin-top: 1.6rem; }
+    summary { width: fit-content; cursor: pointer; font-weight: 700; }
+    .settings { display: flex; gap: 1.25rem 2rem; flex-wrap: wrap; margin-top: .9rem; }
+    fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
+    legend { font-size: .85rem; padding: 0; margin-bottom: .5rem; font-weight: 700; }
+    .segments { display: flex; gap: .2rem; padding: .22rem; background: var(--case); border-radius: .7rem; }
+    .segments label { position: relative; }
+    .segments input { position: absolute; opacity: 0; }
+    .segments span { display: block; padding: .55rem .72rem; border-radius: .48rem; cursor: pointer; }
+    .segments input:checked + span { background: var(--screen); color: white; }
+    .segments input:focus-visible + span { outline: .18rem solid #5844a7; outline-offset: .1rem; }
+    .dates { display: flex; flex-wrap: wrap; gap: .55rem; }
+    .dates label { display: grid; gap: .3rem; font-size: .8rem; }
+    .dates input { padding: .45rem; border: 1px solid var(--edge); border-radius: .4rem; color: var(--ink); background: white; }
+    .date-note { font-size: .8rem; margin: .45rem 0 0; }
     .tuning { animation: tune .2s ease-out; }
     @keyframes tune { from { filter: brightness(1.28); } to { filter: brightness(1); } }
     @media (max-width: 40rem) {
       .camera { grid-template-columns: 1fr; }
       .screen { min-height: 17rem; }
       .controls { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .controls label, select, .status { grid-column: 1 / -1; }
-      select { margin: 0; }
+      .status { grid-column: 1 / -1; }
     }
     @media (prefers-reduced-motion: reduce) { .tuning { animation: none; } }
   </style>
@@ -112,14 +124,33 @@
         <span class="host" id="host"></span>
       </article>
       <div class="controls">
-        <label for="year">存档年份</label>
-        <select id="year"></select>
         <button type="button" id="next">再来一个</button>
         <a class="stay" id="stay" target="_blank" rel="noopener noreferrer" aria-label="留在这里，在新标签页打开原始快照">留在这里 ↗</a>
         <p class="status" id="status" role="status"></p>
       </div>
     </section>
-    <footer>外链来自 <a href="https://en.wikipedia.org/wiki/Special:Random" target="_blank" rel="noopener noreferrer">维基百科随机条目 ↗</a>，快照来自 <a href="https://web.archive.org/">Wayback Machine</a>。</footer>
+    <details id="settings">
+      <summary>探索设置</summary>
+      <div class="settings">
+        <fieldset>
+          <legend>网页语言</legend>
+          <div class="segments">
+            <label><input type="radio" name="language" value="both" checked><span>中英都有</span></label>
+            <label><input type="radio" name="language" value="zh"><span>只中文</span></label>
+            <label><input type="radio" name="language" value="en"><span>只英文</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>时间范围</legend>
+          <div class="dates">
+            <label>开始日期<input id="from" type="date"></label>
+            <label>结束日期<input id="until" type="date"></label>
+          </div>
+          <p class="date-note">留空时在生日到今天之间随机抽取。</p>
+        </fieldset>
+      </div>
+    </details>
+    <footer>快照来自 <a href="https://web.archive.org/">Wayback Machine</a>。也可以逛逛 <a href="https://en.wikipedia.org/wiki/Special:Random" target="_blank" rel="noopener noreferrer">维基百科随机条目 ↗</a>。</footer>
   </main>
   <script>
     const birthday = "2007-01-11";
@@ -128,7 +159,8 @@
       .map(part => String(part).padStart(2, "0")).join("-");
     const camera = document.querySelector(".camera");
     const screen = document.querySelector(".screen");
-    const year = document.querySelector("#year");
+    const from = document.querySelector("#from");
+    const until = document.querySelector("#until");
     const next = document.querySelector("#next");
     const stay = document.querySelector("#stay");
     const date = document.querySelector("#date");
@@ -138,22 +170,52 @@
     const host = document.querySelector("#host");
     const wiki = "https://en.wikipedia.org/w/api.php";
     const availability = "https://archive.org/wayback/available";
+    const knownSites = {
+      zh: ["www.sina.com.cn", "www.sohu.com", "www.163.com", "www.qq.com", "www.ifeng.com",
+        "www.zaobao.com.sg", "www.cnbeta.com.tw", "www.douban.com", "www.guokr.com",
+        "www.ithome.com", "www.zhihu.com", "www.v2ex.com", "www.huxiu.com",
+        "www.jiemian.com", "www.thepaper.cn", "sspai.com", "www.bilibili.com", "www.solidot.org"],
+      en: ["www.bbc.com", "www.bbc.co.uk", "www.npr.org", "www.theguardian.com",
+        "www.wired.com", "www.theverge.com", "arstechnica.com", "slashdot.org",
+        "www.metafilter.com", "news.ycombinator.com", "kottke.org", "www.xkcd.com",
+        "homestarrunner.com", "www.neopets.com", "www.atlasobscura.com", "www.nasa.gov",
+        "www.reuters.com", "www.nytimes.com", "www.imdb.com", "www.techdirt.com"]
+    };
+    const seedLanguages = new Map(Object.entries(knownSites).flatMap(([language, sites]) =>
+      sites.map(site => [site.replace(/^www\./, ""), language])));
     let activeSearch;
+    let previousArchive;
 
-    for (let value = 2007; value <= now.getFullYear(); value++) {
-      year.add(new Option(value, value));
+    for (const input of [from, until]) {
+      input.min = birthday;
+      input.max = today;
     }
 
-    function readCapture(raw, start, end) {
+    function languageOf(url) {
+      const hostName = url.hostname.toLowerCase();
+      const locale = /^\/([a-z]{2})(?:[-_][a-z]{2,8})?(?:\/|$)/i.exec(url.pathname)?.[1]?.toLowerCase();
+      if (locale) return ["zh", "en"].includes(locale) ? locale : null;
+      if (/^(www\.)?bbc\.(com|co\.uk)$/.test(hostName) &&
+          /^\/(arabic|bengali|gahuza|hausa|hindi|indonesia|japanese|korean|mundo|nepali|pashto|persian|pidgin|portuguese|russian|somali|swahili|thai|turkce|ukrainian|urdu|uzbek|vietnamese|yoruba)(\/|$)/i.test(url.pathname)) return null;
+      if (/^(zh|en)\.wikipedia\.org$/.test(hostName)) return hostName.slice(0, 2);
+      if (hostName.endsWith(".wikipedia.org")) return null;
+      return seedLanguages.get(hostName.replace(/^www\./, "")) ?? null;
+    }
+
+    function readCapture(raw, start, end, language) {
       const match = /^https?:\/\/web\.archive\.org\/web\/(\d{4})(\d{2})(\d{2})\d{6}\/(https?:\/\/.+)$/i.exec(raw);
       if (!match) return null;
       const captureDate = match.slice(1, 4).join("-");
       if (captureDate < start || captureDate > end) return null;
+      if (!URL.canParse(match[4])) return null;
       const original = new URL(match[4]);
+      const detected = languageOf(original);
+      if (!detected || (language !== "both" && detected !== language)) return null;
       if (/\.(pdf|zip|exe|docx?|xlsx?|png|jpe?g|mp[34])$/i.test(original.pathname)) return null;
       return {
         date: captureDate,
         host: original.hostname,
+        language: detected,
         archive: raw.replace(/^http:/i, "https:")
       };
     }
@@ -171,49 +233,64 @@
       return data;
     }
 
-    async function discover(start, end, signal) {
+    async function liveLinks(language, signal) {
+      const languages = language === "both" ? ["zh", "en"] : [language];
+      const results = await Promise.allSettled(languages.map(code => getJson(
+        wiki.replace("en.wikipedia.org", code + ".wikipedia.org"),
+        { action: "query", generator: "random", grnnamespace: "0", grnlimit: "10",
+          prop: "extlinks", ellimit: "100", format: "json", formatversion: "2", origin: "*" },
+        signal
+      )));
+      return results.flatMap(result => result.status === "fulfilled"
+        ? (result.value.query?.pages ?? []).flatMap(page => (page.extlinks ?? []).map(link => link.url))
+        : []);
+    }
+
+    async function discover(start, end, language, signal) {
       const startMs = Date.parse(start);
       const endMs = Date.parse(end);
-      const sampleDate = new Date(startMs + Math.random() * (endMs - startMs))
-        .toISOString().slice(0, 10).replaceAll("-", "");
-      for (let attempt = 0; attempt < 3; attempt++) {
-        const wikiData = await getJson(wiki, {
-          action: "query", generator: "random", grnnamespace: "0", grnlimit: "14",
-          prop: "extlinks", ellimit: "200", format: "json", formatversion: "2", origin: "*"
-        }, signal);
-        const candidates = new Map();
-        for (const page of wikiData.query?.pages ?? []) {
-          for (const link of page.extlinks ?? []) {
-            const entry = URL.canParse(link.url) ? new URL(link.url) : null;
-            if (!entry || !["http:", "https:"].includes(entry.protocol) || entry.username || entry.password) continue;
-            const archived = readCapture(entry.href, start, end);
-            if (archived) return archived;
-            if (entry.hostname === "web.archive.org") continue;
-            entry.hash = "";
-            if (!candidates.has(entry.hostname)) candidates.set(entry.hostname, entry);
-          }
+      const links = await liveLinks(language, signal);
+      signal.throwIfAborted();
+      const seeds = language === "both" ? [...knownSites.zh, ...knownSites.en] : knownSites[language];
+      const candidates = new Set(seeds.map(site => "https://" + site + "/"));
+      for (const link of links) {
+        if (!URL.canParse(link)) continue;
+        const entry = new URL(link);
+        if (!["http:", "https:"].includes(entry.protocol) || entry.username || entry.password) continue;
+        const saved = /^\/web\/\d{14}\/(https?:\/\/.+)$/i.exec(entry.pathname + entry.search);
+        const original = entry.hostname === "web.archive.org" && saved && URL.canParse(saved[1])
+          ? new URL(saved[1]) : entry;
+        const detected = languageOf(original);
+        if (detected && (language === "both" || language === detected)) {
+          original.hash = "";
+          candidates.add(original.href);
         }
+      }
+      const pool = [...candidates];
 
-        // Try a mix of linked pages and site homepages. Older deep links are often missing.
-        const pool = [...candidates.values()];
+      for (let attempt = 0; attempt < 3; attempt++) {
+        const days = (endMs - startMs) / 86400000 + 1;
+        const sampled = new Date(startMs + Math.floor(Math.random() * days) * 86400000)
+          .toISOString().slice(0, 10);
+        const sampledYear = sampled.slice(0, 4);
+        const earliest = [start, sampledYear + "-01-01"].sort().at(-1);
+        const latest = [end, sampledYear + "-12-31"].sort()[0];
         const batch = [];
         while (pool.length && batch.length < 6) {
           batch.push(pool.splice(Math.floor(Math.random() * pool.length), 1)[0]);
         }
-
-        const result = await Promise.allSettled(batch.map(async (entry, index) => {
-          const target = index % 2 ? entry.origin + "/" : entry.href;
-          const data = await getJson(availability, { url: target, timestamp: sampleDate }, signal);
+        if (!batch.length) break;
+        const result = await Promise.allSettled(batch.map(async target => {
+          const data = await getJson(availability, { url: target, timestamp: sampled.replaceAll("-", "") + "120000" }, signal);
           const closest = data.archived_snapshots?.closest;
-          const capture = closest?.available && closest.status === "200"
-            ? readCapture(closest.url, start, end) : null;
-          return capture;
+          return closest?.available && closest.status === "200"
+            ? readCapture(closest.url, earliest, latest, language) : null;
         }));
         for (const lookup of result) {
-          if (lookup.status === "fulfilled" && lookup.value) return lookup.value;
+          if (lookup.status === "fulfilled" && lookup.value && lookup.value.archive !== previousArchive) return lookup.value;
         }
         signal.throwIfAborted();
-        if (result.length && result.every(lookup => lookup.status === "rejected")) {
+        if (result.every(lookup => lookup.status === "rejected")) {
           throw new Error("Wayback service unavailable");
         }
       }
@@ -224,8 +301,9 @@
       activeSearch?.abort();
       const search = new AbortController();
       activeSearch = search;
-      const start = year.value === "2007" ? birthday : year.value + "-01-01";
-      const end = year.value === today.slice(0, 4) ? today : year.value + "-12-31";
+      const start = from.value || birthday;
+      const end = until.value || today;
+      const language = document.querySelector('input[name="language"]:checked').value;
       next.disabled = true;
       stay.removeAttribute("href");
       stay.setAttribute("aria-disabled", "true");
@@ -234,18 +312,25 @@
       title.textContent = "正在寻找旧网页…";
       description.textContent = "";
       host.textContent = "";
-      status.textContent = "正在查找 " + year.value + " 年的快照";
+      status.textContent = "正在查找快照";
       try {
-        const result = await discover(start, end, search.signal);
+        if (!from.validity.valid || !until.validity.valid || start > end) {
+          title.textContent = "请检查日期范围";
+          description.textContent = "开始日期须早于或等于结束日期，且两者都在生日到今天之间。";
+          return;
+        }
+        const result = await discover(start, end, language, search.signal);
         if (search.signal.aborted) return;
         if (!result) {
           title.textContent = "这一轮没找到快照";
-          description.textContent = "点「再来一个」换一批网页，或试试别的年份。";
+          description.textContent = "点「再来一个」继续找，或在探索设置里放宽日期范围。";
           return;
         }
         date.dateTime = result.date;
         date.textContent = result.date.replaceAll("-", ".");
         title.textContent = result.host;
+        host.textContent = result.language === "zh" ? "中文" : "英文";
+        previousArchive = result.archive;
         status.textContent = "快照将在新标签页打开";
         stay.href = result.archive;
         stay.removeAttribute("aria-disabled");
@@ -264,7 +349,7 @@
       }
     }
 
-    year.addEventListener("change", showNext);
+    document.querySelector("#settings").addEventListener("change", showNext);
     next.addEventListener("click", showNext);
     camera.hidden = false;
     camera.style.removeProperty("display");
