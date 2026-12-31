@@ -1,11 +1,67 @@
 {
- "updated": "2026-12-30T06:06:18+00:00",
+ "updated": "2026-12-31T01:12:35+00:00",
  "items": [
+  {
+   "topic": "游戏",
+   "source": "机核",
+   "title": "《影之刃零》评测数居Steam年度“好评如潮”新作之首",
+   "url": "https://www.gcores.com/articles/224195",
+   "date": "2026-12-31"
+  },
+  {
+   "topic": "游戏",
+   "source": "机核",
+   "title": "【《蟹蟹寻宝奇遇》】连送15天：Epic开启圣诞年末“喜加一”狂欢",
+   "url": "https://www.gcores.com/articles/223780",
+   "date": "2026-12-31"
+  },
+  {
+   "topic": "科学",
+   "source": "泛科学",
+   "title": "115年廣電媒體專業素養培訓圓滿完成 鼓勵業者共創優質傳播環境",
+   "url": "https://pansci.asia/archives/383105",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "科学",
+   "source": "泛科学",
+   "title": "24場次橫跨全臺、培力逾1,300人次！NCC推動「115年媒體素養公民培力計畫」 多元創新教學深化民眾媒體識讀核心素養",
+   "url": "https://pansci.asia/archives/383117",
+   "date": "2026-12-30"
+  },
   {
    "topic": "科学",
    "source": "泛科学",
    "title": "下午喝咖啡恐干擾生理節律？4萬人研究揭曉：中午前喝才有助降低心血管死亡率",
    "url": "https://pansci.asia/archives/383008",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "太空",
+   "source": "NASA",
+   "title": "2026 NASA Engineering & Safety Center Honor Awards",
+   "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "太空",
+   "source": "NASA",
+   "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+   "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "太空",
+   "source": "NASA",
+   "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+   "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "太空",
+   "source": "NASA",
+   "title": "Snowy Chicago",
+   "url": "https://www.nasa.gov/image-article/snowy-chicago/",
    "date": "2026-12-30"
   },
   {
@@ -25,8 +81,323 @@
   {
    "topic": "技术",
    "source": "少数派",
+   "title": "抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道",
+   "url": "https://sspai.com/post/121517",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "技术",
+   "source": "少数派",
+   "title": "看什么·特别篇 | 为你的 2026 年度最佳颁个奖",
+   "url": "https://sspai.com/post/121770",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "技术",
+   "source": "少数派",
+   "title": "《明日公园·少数派播客》特辑已经上线，欢迎订阅",
+   "url": "https://sspai.com/post/121876",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "技术",
+   "source": "少数派",
    "title": "App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标",
    "url": "https://sspai.com/post/121562",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "技术",
+   "source": "奇客资讯",
+   "title": "哈勃发现一颗正被母星磁虹吸的行星",
+   "url": "https://www.solidot.org/story?sid=86301",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "技术",
+   "source": "奇客资讯",
+   "title": "SpaceX 计划建造月球通信网络",
+   "url": "https://www.solidot.org/story?sid=86300",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "技术",
+   "source": "奇客资讯",
+   "title": "监控视频拍到熊本地震断层破裂瞬间",
+   "url": "https://www.solidot.org/story?sid=86299",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "技术",
+   "source": "奇客资讯",
+   "title": "自然网站恢复上线",
+   "url": "https://www.solidot.org/story?sid=86298",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "技术",
+   "source": "奇客资讯",
+   "title": "Meta AI 负责人汪滔在闭门会议称人类相对于 AI 而言是蠢货",
+   "url": "https://www.solidot.org/story?sid=86297",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "技术",
+   "source": "奇客资讯",
+   "title": "原昌宏从围棋中获得 QR 码的灵感",
+   "url": "https://www.solidot.org/story?sid=86296",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "技术",
+   "source": "奇客资讯",
+   "title": "AI 音乐人在 Spotify 上大量流失听众",
+   "url": "https://www.solidot.org/story?sid=86295",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "技术",
+   "source": "奇客资讯",
+   "title": "glibc 发现有 26 年历史的无密码本地 root 提权漏洞",
+   "url": "https://www.solidot.org/story?sid=86294",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "技术",
+   "source": "奇客资讯",
+   "title": "手机平板冰箱电视等 2027 年不再有补贴",
+   "url": "https://www.solidot.org/story?sid=86293",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "人文",
+   "source": "Open Culture",
+   "title": "What’s Entering the Public Domain in 2027: Classic Dracula and Frankenstein Films, Babar, the Marx Brothers, Charlie Chaplin & More",
+   "url": "https://www.openculture.com/2026/12/whats-entering-the-public-domain-in-2027.html",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "社会",
+   "source": "端传媒",
+   "title": "五問美國空襲古巴：能複製委內瑞拉模式，還是陷入伊朗式泥沼？",
+   "url": "https://theinitium.com/20261231-international-us-attacking-cuba/",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "社会",
+   "source": "端传媒",
+   "title": "日間銳舞，在白天尋找另一種生活節奏",
+   "url": "https://theinitium.com/20261231-mainland-daytime-ravers/",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "社会",
+   "source": "端传媒",
+   "title": "誰是「間諜」？美國眼中的中國威脅｜端聞 Podcast",
+   "url": "https://theinitium.com/20261230-initium-audio-chinese-espionage-data-analysis/",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "社会",
+   "source": "端传媒",
+   "title": "美軍空襲古巴：特朗普與魯比奧要的是什麼？｜Whatsnew",
+   "url": "https://theinitium.com/20261230-whatsnew-us-cuba-airstrikes-next-step/",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "设计",
+   "source": "ArchDaily 中国",
+   "title": "ONTO Álvaro Obregón / CRB Arquitectos",
+   "url": "https://www.archdaily.cn/zh/1191125/onto-alvaro-obregon-crb-arquitectos",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "设计",
+   "source": "ArchDaily 中国",
+   "title": "Prisma 住宅 / PS | Pascali Semerdjian Arquitetos",
+   "url": "https://www.archdaily.cn/zh/1191027/prisma-zhu-zhai-ps-pascali-semerdjian-arquitetos",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "设计",
+   "source": "ArchDaily 中国",
+   "title": "三玛丽亚 / Claudio Rojas",
+   "url": "https://www.archdaily.cn/zh/1191121/san-ma-li-ya-claudio-rojas",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "设计",
+   "source": "ArchDaily 中国",
+   "title": "磨坊之家 / Silverline",
+   "url": "https://www.archdaily.cn/zh/1065985/mo-fang-zhi-jia-silverline",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "设计",
+   "source": "ArchDaily 中国",
+   "title": "SARVASVA 大楼 / SPASM Design Architects",
+   "url": "https://www.archdaily.cn/zh/1166787/sarvasva-da-lou-spasm-design-architects",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "设计",
+   "source": "ArchDaily 中国",
+   "title": "沙丘隐居之所 / Anders Berensson Architects",
+   "url": "https://www.archdaily.cn/zh/1191072/sha-qiu-yin-ju-zhi-suo-anders-berensson-architects",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "设计",
+   "source": "ArchDaily 中国",
+   "title": "在乡村建造：2026年乡村建筑的四种路径",
+   "url": "https://www.archdaily.cn/zh/1190851/zai-xiang-cun-jian-zao-2026nian-xiang-cun-jian-zhu-de-si-chong-lu-jing",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "设计",
+   "source": "ArchDaily 中国",
+   "title": "石幕住宅 / BLANKPAGE Architects",
+   "url": "https://www.archdaily.cn/zh/1190917/shi-mu-zhu-zhai-blankpage-architects",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "设计",
+   "source": "ArchDaily 中国",
+   "title": "从拖车房到梦想宫殿：《遗弃的副本》探寻美墨边境的移民建筑",
+   "url": "https://www.archdaily.cn/zh/1191096/cong-tuo-che-fang-dao-meng-xiang-gong-dian-yi-qi-de-fu-ben-tan-xun-mei-mo-bian-jing-de-yi-min-jian-zhu",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "设计",
+   "source": "ArchDaily 中国",
+   "title": "EOS 酒店 / Not a Number Architects + Yellow Lab + Pavlidou Architects",
+   "url": "https://www.archdaily.cn/zh/1191077/eos-jiu-dian-not-a-number-architects",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "设计",
+   "source": "ArchDaily 中国",
+   "title": "全球目前在建的25座最高建筑",
+   "url": "https://www.archdaily.cn/zh/980342/quan-qiu-mu-qian-zai-jian-de-25zuo-zui-gao-jian-zhu",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "设计",
+   "source": "ArchDaily 中国",
+   "title": "楼梯、坡道与屋顶：建筑如何让人们动起来",
+   "url": "https://www.archdaily.cn/zh/1190854/lou-ti-po-dao-yu-wu-ding-jian-zhu-ru-he-rang-ren-men-dong-qi-lai",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "设计",
+   "source": "ArchDaily 中国",
+   "title": "PROJECT RESIDENCE_1916 / Minimalist Architecture & Design Studio",
+   "url": "https://www.archdaily.cn/zh/1190835/project-residence-1916-minimalist-architecture-and-design-studio",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "设计",
+   "source": "ArchDaily 中国",
+   "title": "育成社会福利基金会庇护工场园区 / 上海潘冀建筑设计",
+   "url": "https://www.archdaily.cn/zh/1190703/yu-cheng-she-hui-fu-li-ji-jin-hui-bi-hu-gong-chang-yuan-qu-shang-hai-pan-ji-jian-zhu-she-ji",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "设计",
+   "source": "ArchDaily 中国",
+   "title": "香港中文大学文物馆展厅翻新工程 / Canalside Studio",
+   "url": "https://www.archdaily.cn/zh/1191061/xiang-gang-zhong-wen-da-xue-wen-wu-guan-zhan-ting-fan-xin-gong-cheng-canalside-studio",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "博物",
+   "source": "史密森尼杂志",
+   "title": "In 1968, NASA's Apollo 8 Spacecraft Captured a Picture of a Nuclear Explosion on Earth—but for Decades, No One Knew",
+   "url": "https://www.smithsonianmag.com/smart-news/in-1968-nasas-apollo-8-spacecraft-captured-a-picture-of-a-nuclear-explosion-but-for-decades-no-one-knew-180990128/",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "博物",
+   "source": "史密森尼杂志",
+   "title": "For the First Time, Visitors Can Explore the Centuries-Old Underground Tunnels Beneath Rome’s Capitoline Hill",
+   "url": "https://www.smithsonianmag.com/smart-news/for-the-first-time-visitors-can-explore-the-centuries-old-underground-tunnels-beneath-romes-capitoline-hill-revealing-ancient-temple-foundations-and-a-demolished-neighborhood-180990121/",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "博物",
+   "source": "史密森尼杂志",
+   "title": "You Could One Day Light Up a Room by Wearing Wooden Jewelry That Glows Thanks to a Bioluminescent Fungus",
+   "url": "https://www.smithsonianmag.com/smart-news/you-could-one-day-light-up-a-room-by-wearing-wooden-jewelry-that-glows-thanks-to-a-bioluminescent-fungus-180990122/",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "博物",
+   "source": "史密森尼杂志",
+   "title": "Marvel at the Wonder of Our Solar System and Beyond With These 11 Stunning Celestial Events in 2027",
+   "url": "https://www.smithsonianmag.com/science-nature/marvel-at-the-wonder-of-our-solar-system-and-beyond-with-these-11-stunning-celestial-events-in-2027-180990124/",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "博物",
+   "source": "史密森尼杂志",
+   "title": "Two Nazi-Looted 14th-Century Masterpieces Were Almost Sold for $214 Each. Now, They Could Fetch Up to $600,000 Apiece",
+   "url": "https://www.smithsonianmag.com/smart-news/almost-auctioned-for-214-each-two-nazi-looted-14th-century-masterpieces-could-now-fetch-up-to-600000-apiece-180990126/",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "博物",
+   "source": "史密森尼杂志",
+   "title": "A Yellow-Bellied Bird With a Strange Call Appeared in Rhode Island. Birders Are Flocking to It but Still Can't Identify Its Species",
+   "url": "https://www.smithsonianmag.com/smart-news/a-yellow-bellied-bird-with-a-strange-call-appeared-in-rhode-island-birders-are-flocking-to-see-it-but-still-cant-identify-its-species-180990120/",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "博物",
+   "source": "史密森尼杂志",
+   "title": "Museum in England Revises Archival Records to Credit Indigenous Collectors for Animal Specimens Found in Australia",
+   "url": "https://www.smithsonianmag.com/smart-news/museum-in-england-revises-archival-records-to-credit-indigenous-collectors-for-animal-specimens-found-in-australia-180990118/",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "博物",
+   "source": "史密森尼杂志",
+   "title": "Six Scientific Discoveries From 2026 That Could Lead to New Inventions",
+   "url": "https://www.smithsonianmag.com/innovation/six-scientific-discoveries-from-2026-that-could-lead-to-new-inventions-180990103/",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "游戏",
+   "source": "机核",
+   "title": "“神鹰”振翅之前，中国的孩子们都在玩什么游戏？| 中国单机游戏30年 Vol.01",
+   "url": "https://www.gcores.com/radios/221877",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "游戏",
+   "source": "机核",
+   "title": "米哈游《雨之城》过审：2026年12月份网络游戏审批信息公布",
+   "url": "https://www.gcores.com/articles/224214",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "游戏",
+   "source": "机核",
+   "title": "今年再也不录酒桌会了，《真是购了》第三期，录音笔VOL.858",
+   "url": "https://www.gcores.com/radios/224198",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "游戏",
+   "source": "机核",
+   "title": "成都IF游戏展将于1月2日开幕",
+   "url": "https://www.gcores.com/articles/224205",
+   "date": "2026-12-30"
+  },
+  {
+   "topic": "游戏",
+   "source": "机核",
+   "title": "《明日方舟：终末地》2.0 试玩会小记：破碎协议是好玩的",
+   "url": "https://www.gcores.com/articles/224204",
    "date": "2026-12-30"
   },
   {
@@ -76,13 +447,6 @@
    "source": "机核",
    "title": "用“人体炼成”复活亡妹的养成游戏《Hollow Heart》正式公布，预计2027年登陆Steam",
    "url": "https://www.gcores.com/articles/224115",
-   "date": "2026-12-30"
-  },
-  {
-   "topic": "游戏",
-   "source": "机核",
-   "title": "【《岛屿生存者》】连送15天：Epic开启圣诞年末“喜加一”狂欢",
-   "url": "https://www.gcores.com/articles/223780",
    "date": "2026-12-30"
   },
   {
@@ -198,38 +562,17 @@
    "date": "2026-12-29"
   },
   {
-   "topic": "技术",
-   "source": "奇客资讯",
-   "title": "时差反应对睡眠时长的干扰持续较短，但对 REM 睡眠持续较长",
-   "url": "https://www.solidot.org/story?sid=86284",
-   "date": "2026-12-29"
-  },
-  {
-   "topic": "技术",
-   "source": "奇客资讯",
-   "title": "MIT 工程师将塑料垃圾变成食品原料",
-   "url": "https://www.solidot.org/story?sid=86283",
-   "date": "2026-12-29"
-  },
-  {
-   "topic": "技术",
-   "source": "奇客资讯",
-   "title": "Linux Man pages 再次因缺乏资金停止维护",
-   "url": "https://www.solidot.org/story?sid=86282",
-   "date": "2026-12-29"
-  },
-  {
-   "topic": "技术",
-   "source": "奇客资讯",
-   "title": "Anthropic 声称将删除从用户机器上收集的“欺诈检测”信息",
-   "url": "https://www.solidot.org/story?sid=86281",
-   "date": "2026-12-29"
-  },
-  {
    "topic": "人文",
    "source": "Open Culture",
    "title": "What Happened to the Seven Wonders of the Ancient World — and What They Looked Like During Their Glory Days",
    "url": "https://www.openculture.com/2026/12/what-happened-to-the-seven-wonders-of-the-ancient-world.html",
+   "date": "2026-12-29"
+  },
+  {
+   "topic": "社会",
+   "source": "报道者",
+   "title": "沉默的選民、失準的數字：2026九合一選舉揭開的台灣民調危機",
+   "url": "https://www.twreporter.org/a/2026-local-elections-exposed-crisis-of-trust-in-polling",
    "date": "2026-12-29"
   },
   {
@@ -272,6 +615,62 @@
    "source": "ArchDaily 中国",
    "title": "Teodoro García I / Estudio PB.",
    "url": "https://www.archdaily.cn/zh/1191088/teodoro-garcia-i-estudio-pb",
+   "date": "2026-12-29"
+  },
+  {
+   "topic": "博物",
+   "source": "史密森尼杂志",
+   "title": "'It's Amazing': Meet China's Rare All-White Panda, Which Wildlife Researchers Tracked for Seven Years as He Grew Into an Adult",
+   "url": "https://www.smithsonianmag.com/smart-news/its-amazing-meet-chinas-rare-all-white-panda-which-wildlife-researchers-tracked-for-seven-years-as-he-grew-into-an-adult-180990119/",
+   "date": "2026-12-29"
+  },
+  {
+   "topic": "博物",
+   "source": "史密森尼杂志",
+   "title": "Happy Public Domain Day! Starting in 2027, You Will Be Free to Summon Boris Karloff's 'Frankenstein' and Béla Lugosi's 'Dracula' From the Grave",
+   "url": "https://www.smithsonianmag.com/arts-culture/happy-public-domain-day-starting-in-2027-you-will-be-free-to-summon-boris-karloffs-frankenstein-and-bela-lugosis-dracula-from-the-grave-180990117/",
+   "date": "2026-12-29"
+  },
+  {
+   "topic": "游戏",
+   "source": "机核",
+   "title": "我们的年度游戏2026",
+   "url": "https://www.gcores.com/radios/224005",
+   "date": "2026-12-29"
+  },
+  {
+   "topic": "游戏",
+   "source": "机核",
+   "title": "《原子之心：The CUBE》首支实机公布，Mundfish联合创始人谈《原子之心》的视觉特色",
+   "url": "https://www.gcores.com/videos/224163",
+   "date": "2026-12-29"
+  },
+  {
+   "topic": "技术",
+   "source": "奇客资讯",
+   "title": "时差反应对睡眠时长的干扰持续较短，但对 REM 睡眠持续较长",
+   "url": "https://www.solidot.org/story?sid=86284",
+   "date": "2026-12-29"
+  },
+  {
+   "topic": "技术",
+   "source": "奇客资讯",
+   "title": "MIT 工程师将塑料垃圾变成食品原料",
+   "url": "https://www.solidot.org/story?sid=86283",
+   "date": "2026-12-29"
+  },
+  {
+   "topic": "技术",
+   "source": "奇客资讯",
+   "title": "Linux Man pages 再次因缺乏资金停止维护",
+   "url": "https://www.solidot.org/story?sid=86282",
+   "date": "2026-12-29"
+  },
+  {
+   "topic": "技术",
+   "source": "奇客资讯",
+   "title": "Anthropic 声称将删除从用户机器上收集的“欺诈检测”信息",
+   "url": "https://www.solidot.org/story?sid=86281",
    "date": "2026-12-29"
   },
   {
@@ -382,20 +781,6 @@
   {
    "topic": "博物",
    "source": "史密森尼杂志",
-   "title": "'It's Amazing': Meet China's Rare All-White Panda, Which Wildlife Researchers Tracked for Seven Years as He Grew Into an Adult",
-   "url": "https://www.smithsonianmag.com/smart-news/its-amazing-meet-chinas-rare-all-white-panda-which-wildlife-researchers-tracked-for-seven-years-as-he-grew-into-an-adult-180990119/",
-   "date": "2026-12-29"
-  },
-  {
-   "topic": "博物",
-   "source": "史密森尼杂志",
-   "title": "Happy Public Domain Day! Starting in 2027, You Will Be Free to Summon Boris Karloff's 'Frankenstein' and Béla Lugosi's 'Dracula' From the Grave",
-   "url": "https://www.smithsonianmag.com/arts-culture/happy-public-domain-day-starting-in-2027-you-will-be-free-to-summon-boris-karloffs-frankenstein-and-bela-lugosis-dracula-from-the-grave-180990117/",
-   "date": "2026-12-29"
-  },
-  {
-   "topic": "博物",
-   "source": "史密森尼杂志",
    "title": "Anthropic's A.I. Found 270 Potential Biological 'Discoveries.' Now, the Company Will Pay Scientists Up to $100 Million to Test Them",
    "url": "https://www.smithsonianmag.com/smart-news/anthropics-ai-found-270-potential-biological-discoveries-now-the-company-will-pay-scientists-up-to-100-million-to-test-them-180990114/",
    "date": "2026-12-29"
@@ -412,20 +797,6 @@
    "source": "史密森尼杂志",
    "title": "How the Deadliest Bridge Disaster of the 19th Century Underscored the Need for Sweeping Reforms to the Railroad Industry",
    "url": "https://www.smithsonianmag.com/history/how-the-deadliest-bridge-disaster-of-the-19th-century-underscored-the-need-for-sweeping-reforms-to-the-railroad-industry-180990081/",
-   "date": "2026-12-29"
-  },
-  {
-   "topic": "游戏",
-   "source": "机核",
-   "title": "我们的年度游戏2026",
-   "url": "https://www.gcores.com/radios/224005",
-   "date": "2026-12-29"
-  },
-  {
-   "topic": "游戏",
-   "source": "机核",
-   "title": "《原子之心：The CUBE》首支实机公布，Mundfish联合创始人谈《原子之心》的视觉特色",
-   "url": "https://www.gcores.com/videos/224163",
    "date": "2026-12-29"
   },
   {
@@ -478,6 +849,55 @@
    "date": "2026-12-28"
   },
   {
+   "topic": "技术",
+   "source": "少数派",
+   "title": "派评 | 近期值得关注的 App",
+   "url": "https://sspai.com/post/121804",
+   "date": "2026-12-28"
+  },
+  {
+   "topic": "人文",
+   "source": "Open Culture",
+   "title": "Disneyland Was Built in Just One Year: Original Footage Takes You from Start to Finish",
+   "url": "https://www.openculture.com/2026/12/disneyland-was-built-in-just-one-year-original-footage-takes-you-from-start-to-finish.html",
+   "date": "2026-12-28"
+  },
+  {
+   "topic": "社会",
+   "source": "报道者",
+   "title": "為何與矮靈有約？一場攸關族群存滅、延續文化命脈的重要祭儀，走進賽夏族十年大祭現場",
+   "url": "https://www.twreporter.org/a/podcast-2026-12-29",
+   "date": "2026-12-28"
+  },
+  {
+   "topic": "社会",
+   "source": "报道者",
+   "title": "民代直播收「抖內」：政治獻金還是兼職收入？跨黨派立委表態支持修法，各國怎麼管？",
+   "url": "https://www.twreporter.org/a/politicians-accepting-donations-through-livestreaming",
+   "date": "2026-12-28"
+  },
+  {
+   "topic": "社会",
+   "source": "端传媒",
+   "title": "拍下白紙之後，與國保對話：導演周子傑的兩次紀錄",
+   "url": "https://theinitium.com/20261229-mainland-zhou-zijie-sorry-sir-i-recorded/",
+   "date": "2026-12-28"
+  },
+  {
+   "topic": "社会",
+   "source": "端传媒",
+   "title": "【華爾街日報】川普警告稱，晶片法案將使中國進攻台灣「不可避免」",
+   "url": "https://theinitium.com/20261229-wsj-trump-warns-chinese-attack-on-taiwan-inevitable-due-to-chip-bill/",
+   "date": "2026-12-28"
+  },
+  {
+   "topic": "社会",
+   "source": "端传媒",
+   "title": "補看週末：特朗普、晶片法案與台灣",
+   "url": "https://theinitium.com/20261228-weekly/",
+   "date": "2026-12-28"
+  },
+  {
    "topic": "太空",
    "source": "NASA",
    "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
@@ -503,13 +923,6 @@
    "source": "NASA",
    "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
    "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
-   "date": "2026-12-28"
-  },
-  {
-   "topic": "技术",
-   "source": "少数派",
-   "title": "派评 | 近期值得关注的 App",
-   "url": "https://sspai.com/post/121804",
    "date": "2026-12-28"
   },
   {
@@ -562,48 +975,6 @@
    "date": "2026-12-28"
   },
   {
-   "topic": "人文",
-   "source": "Open Culture",
-   "title": "Disneyland Was Built in Just One Year: Original Footage Takes You from Start to Finish",
-   "url": "https://www.openculture.com/2026/12/disneyland-was-built-in-just-one-year-original-footage-takes-you-from-start-to-finish.html",
-   "date": "2026-12-28"
-  },
-  {
-   "topic": "社会",
-   "source": "报道者",
-   "title": "為何與矮靈有約？一場攸關族群存滅、延續文化命脈的重要祭儀，走進賽夏族十年大祭現場",
-   "url": "https://www.twreporter.org/a/podcast-2026-12-29",
-   "date": "2026-12-28"
-  },
-  {
-   "topic": "社会",
-   "source": "报道者",
-   "title": "民代直播收「抖內」：政治獻金還是兼職收入？跨黨派立委表態支持修法，各國怎麼管？",
-   "url": "https://www.twreporter.org/a/politicians-accepting-donations-through-livestreaming",
-   "date": "2026-12-28"
-  },
-  {
-   "topic": "社会",
-   "source": "端传媒",
-   "title": "拍下白紙之後，與國保對話：導演周子傑的兩次紀錄",
-   "url": "https://theinitium.com/20261229-mainland-zhou-zijie-sorry-sir-i-recorded/",
-   "date": "2026-12-28"
-  },
-  {
-   "topic": "社会",
-   "source": "端传媒",
-   "title": "【華爾街日報】川普警告稱，晶片法案將使中國進攻台灣「不可避免」",
-   "url": "https://theinitium.com/20261229-wsj-trump-warns-chinese-attack-on-taiwan-inevitable-due-to-chip-bill/",
-   "date": "2026-12-28"
-  },
-  {
-   "topic": "社会",
-   "source": "端传媒",
-   "title": "補看週末：特朗普、晶片法案與台灣",
-   "url": "https://theinitium.com/20261228-weekly/",
-   "date": "2026-12-28"
-  },
-  {
    "topic": "博物",
    "source": "史密森尼杂志",
    "title": "A Historian Unearthed a 1593 Lawsuit Against William Shakespeare, Who Had Been in Debt During a Bubonic Plague Outbreak",
@@ -632,13 +1003,6 @@
    "date": "2026-12-27"
   },
   {
-   "topic": "技术",
-   "source": "少数派",
-   "title": "派早报：国补带动销售超 2.4 万亿，将优化实施机制",
-   "url": "https://sspai.com/post/121734",
-   "date": "2026-12-27"
-  },
-  {
    "topic": "社会",
    "source": "报道者",
    "title": "海上囚徒：登船前、那一夜、上銬之後",
@@ -655,15 +1019,15 @@
   {
    "topic": "社会",
    "source": "报道者",
-   "title": "孤海上，離毒品最近的人",
-   "url": "https://www.twreporter.org/a/closest-to-the-drugs-foreign-crew-left-behind",
+   "title": "運毒「斷點」諜對諜：金三角毒品來台海路變化，與東南亞船工受僱軌跡",
+   "url": "https://www.twreporter.org/a/golden-triangle-drug-smuggling-route-trends-southeast-asian-crew-shift",
    "date": "2026-12-27"
   },
   {
    "topic": "社会",
    "source": "报道者",
-   "title": "運毒「斷點」諜對諜：金三角毒品來台海路變化，與東南亞船工受僱軌跡",
-   "url": "https://www.twreporter.org/a/golden-triangle-drug-smuggling-route-trends-southeast-asian-crew-shift",
+   "title": "孤海上，離毒品最近的人",
+   "url": "https://www.twreporter.org/a/closest-to-the-drugs-foreign-crew-left-behind",
    "date": "2026-12-27"
   },
   {
@@ -678,6 +1042,13 @@
    "source": "端传媒",
    "title": "世間已無Clint Eastwood",
    "url": "https://theinitium.com/20261228-opinion-the-death-of-clint-eastwood/",
+   "date": "2026-12-27"
+  },
+  {
+   "topic": "技术",
+   "source": "少数派",
+   "title": "派早报：国补带动销售超 2.4 万亿，将优化实施机制",
+   "url": "https://sspai.com/post/121734",
    "date": "2026-12-27"
   },
   {
@@ -920,13 +1291,6 @@
   },
   {
    "topic": "科学",
-   "source": "泛科学",
-   "title": "失智症不只有阿茲海默！中風、水腦症、飲酒過量也會致病，醫師解析常見失智類型與症狀",
-   "url": "https://pansci.asia/archives/382927",
-   "date": "2026-12-18"
-  },
-  {
-   "topic": "科学",
    "source": "Quanta",
    "title": "Why Does Nature Rhyme?",
    "url": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
@@ -944,6 +1308,13 @@
    "source": "Open Culture",
    "title": "How Stanley Kubrick Used Revolutionary Camera Technology to Make Barry Lyndon Look Like an Eighteenth-Century Painting",
    "url": "https://www.openculture.com/2026/12/kubrick-revolutionary-camera-technology-barry-lyndon-painting.html",
+   "date": "2026-12-18"
+  },
+  {
+   "topic": "科学",
+   "source": "泛科学",
+   "title": "失智症不只有阿茲海默！中風、水腦症、飲酒過量也會致病，醫師解析常見失智類型與症狀",
+   "url": "https://pansci.asia/archives/382927",
    "date": "2026-12-18"
   },
   {
