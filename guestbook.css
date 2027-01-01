@@ -1,0 +1,21 @@
+#guestbook{margin-top:3.5rem;scroll-margin-top:1rem}
+#book-title{font-size:2rem;margin-bottom:.4rem}
+#guestbook>p,#notice,#messages time,#messages>p{color:var(--shade)}
+#message-form{margin:1.35rem 0 1.8rem}
+#guestbook textarea,#guestbook input,#guestbook button{font:inherit;color:inherit;border:1px solid #8ba19e;background:transparent;border-radius:4px;padding:.55rem .9rem;min-width:0}
+#guestbook textarea{background:#fffefa;width:100%;display:block;resize:vertical;min-height:6rem;margin:.4rem 0 1rem}
+#guestbook button{cursor:pointer}
+#guestbook button[type=submit]{margin-left:auto;background:var(--ink);color:white;border-color:var(--ink)}
+#guestbook button:hover:not(:disabled){background:var(--red);border-color:var(--red);color:white}
+#guestbook button:disabled{opacity:.65;cursor:wait}
+#guestbook :focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.postrow{display:flex;align-items:center;gap:.75rem}
+#guestbook input{width:min(52%,18rem);background:#fffefa}
+#notice,#messages time{font-size:.875rem}
+#notice,#feedback:not(:empty){margin-top:.8rem}
+#feedback{color:var(--red)}
+#messages article{border-top:1px solid var(--line);padding:1.25rem 0;overflow-wrap:anywhere}
+#messages strong{font-family:var(--serif);font-size:1.15rem}
+#messages time{margin-left:1rem;white-space:nowrap}
+#messages article p{margin-top:.4rem;white-space:pre-wrap;line-height:1.85}
+@media(max-width:480px){.mast span,.mast a{font-size:14px}.mast i{margin:0 3px}.postrow{display:grid;grid-template-columns:auto 1fr;gap:.65rem}#guestbook input{width:100%}#guestbook button[type=submit]{width:100%;grid-column:1/-1}}

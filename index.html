@@ -6,10 +6,12 @@
 <title>戴周豪 · 站点目录</title>
 <meta name="description" content="戴周豪的个人主页。每日英文阅读、过去的互联网摄影机、翻棋与课程复习工具。">
 <link rel="stylesheet" href="./style.css">
+<link rel="stylesheet" href="./guestbook.css">
+<script src="./guestbook.js" defer></script>
 </head>
 <body>
 <main class="home">
-<header class="mast"><span>戴周豪 <i>/</i> Zhouhao Dai</span><a href="https://github.com/daizhouhao">GitHub ↗</a></header>
+<header class="mast"><span>戴周豪 <i>/</i> Zhouhao Dai</span><span><a href="#guestbook">留言簿</a>　<a href="https://github.com/daizhouhao">GitHub ↗</a></span></header>
 <section class="hero">
 <div><h1>站点目录</h1><p>阅读、实验与学习工具</p></div>
 <img src="./coast.svg" alt="" width="490" height="158">
@@ -21,5 +23,24 @@
 <a href="/maogai-review/"><b>04</b><div><h2>毛概刷题</h2><p>期末练习、错题本与题目收藏。</p></div><small>学习</small></a>
 <a href="/party-exam-review/"><b>05</b><div><h2>入党考试错题复习</h2><p>导入错题，按题型和出错频率练习。</p></div><small>学习</small></a>
 </nav>
+<section id="guestbook" aria-labelledby="book-title">
+<h2 id="book-title">留言簿</h2>
+<p>想聊聊今天的阅读，或是给哪个小作品提个建议？</p>
+<form id="message-form" autocomplete="off">
+<label for="message">留言</label>
+<textarea id="message" name="body" rows="4" required maxlength="500" placeholder="写几句话吧…" aria-describedby="notice"></textarea>
+<input name="website" tabindex="-1" aria-hidden="true" hidden>
+<div class="postrow">
+<label for="nickname">署名</label>
+<input id="nickname" name="nickname" maxlength="20" placeholder="选填，留空为匿名">
+<button type="submit" disabled>发布留言</button>
+</div>
+<p id="notice">留言会立即公开。昵称由访客自填，请勿留下联系方式等隐私信息。</p>
+<p role="status" id="feedback"></p>
+</form>
+<noscript>启用 JavaScript 后即可阅读和发表留言。</noscript>
+<div id="messages"></div>
+<button type="button" id="more" hidden>更多留言</button>
+</section>
 </main>
 </body></html>
