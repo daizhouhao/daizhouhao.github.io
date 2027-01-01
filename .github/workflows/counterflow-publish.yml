@@ -8,9 +8,6 @@ on:
       - '.github/edition/cloud-check.json'
       - '.github/workflows/counterflow-publish.yml'
   workflow_dispatch:
-  schedule:
-    # Repair a missed publication without creating a second edition.
-    - cron: '37 0,2 * * *'
 
 permissions:
   contents: write
@@ -42,7 +39,7 @@ jobs:
           fi
           test "$(ls counterflow/issues/*.json | sort | tail -1)" = "counterflow/issues/$day.json"
           python3 -m pip install reportlab==4.4.9 fonttools==4.61.0 Pillow==12.0.0 pypdf==6.6.0
-          if [[ -f counterflow/$day/issue.pdf && "$GITHUB_EVENT_NAME" != schedule ]]; then
+          if [[ -f counterflow/$day/issue.pdf ]]; then
             # Exercise the full font and illustration pipeline without replacing the archive.
             python3 -B .github/edition/proof.py "counterflow/issues/$day.json"
           fi
@@ -72,7 +69,6 @@ jobs:
               cmp -s "counterflow/$path" "$RUNNER_TEMP/live" || return 1
             done
           }
-          if [[ "$GITHUB_EVENT_NAME" == schedule ]] && verify; then exit 0; fi
           # GITHUB_TOKEN commits do not start a branch-based Pages build.
           for n in 1 2 3 4; do
             if gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent; then break; fi
