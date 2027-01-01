@@ -55,7 +55,10 @@ async function paint(){
       link.title = pages[index].textContent;
     } else continue;
     link.setAttribute('aria-label',link.title);
-    const [x,y,u,v] = view.convertToViewportRectangle(a.rect);
+    // All magazine pages have a zero-origin media box and no rotation.
+    // PDF rectangles start at bottom left, CSS boxes start at top left.
+    const [x,bottom,u,top] = a.rect;
+    const y=view.height-bottom, v=view.height-top;
     Object.assign(link.style,{left:100*Math.min(x,u)/view.width+'%',
       top:100*Math.min(y,v)/view.height+'%',width:100*Math.abs(x-u)/view.width+'%',
       height:100*Math.abs(y-v)/view.height+'%'});
