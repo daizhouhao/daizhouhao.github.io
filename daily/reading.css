@@ -1,0 +1,17 @@
+main{max-width:740px}
+.edition{padding:44px 0 32px}
+.tag,.meta,footer{color:var(--shade);font-size:14px;line-height:1.9}
+.tag,.source{color:var(--red)}
+h1{font-size:clamp(34px,7.6vw,72px);letter-spacing:-.045em;margin:4px 0 23px}
+.edition h2{font-size:26px}
+em{font:italic 21px/1.4 Georgia;color:var(--shade)}
+article,footer{border-top:1px solid var(--line);padding:32px 0 40px}
+article:first-of-type{border-top:2px solid}
+article h2{font-size:clamp(29px,4.8vw,42px);margin:10px 0;line-height:1.14}
+h3{font-size:20px;line-height:1.55}
+.meta{margin-top:12px}
+article p,.edition p{font-size:17px;line-height:1.95;margin-top:18px}
+article p:lang(en){font:20px/1.65 Georgia,serif;color:#273d42}
+.source{display:inline-block;margin-top:20px;border-bottom:1px solid}
+footer{text-align:center}
+@media(max-width:520px){.edition{padding:28px 0}.tag{font-size:13px}.edition h2{font-size:22px}article p:lang(en){font-size:18px}}

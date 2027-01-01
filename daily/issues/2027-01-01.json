@@ -1,0 +1,45 @@
+{
+  "date": "2027-01-01",
+  "volume": "038",
+  "theme": "一个仍有待理解的世界",
+  "english": "A World Still to Be Understood",
+  "intro": "新年的第一期，从人类大脑的动力学出发，探索好奇心的形成机制，再回顾英国电网的诞生。",
+  "articles": [
+    {
+      "title": "Mapping our dynamic minds",
+      "zh": "绘制动态心智的地图",
+      "author": "Morten L Kringelbach & Gustavo Deco",
+      "source": "Aeon",
+      "published": "2026-12-22",
+      "level": "C1",
+      "minutes": "25–30",
+      "url": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
+      "lead": "In 1940, novelist John Steinbeck and marine biologist Ed Ricketts embarked on an expedition to the Sea of Cortez. Their reflections on human consciousness provide an unexpected starting point for two contemporary neuroscientists. Drawing on mathematics, physics and computational modelling, they explore how the dynamic organisation of the brain might give rise to emotion, intelligence and conscious experience.",
+      "note": "大脑和海洋都在不停地变化。面对有限的观测，研究者怎样用数学模型理解整个系统的时空变化？两位作者从全脑建模谈到临界状态、能量效率和意识。读到数字孪生时，不妨想一想，模型能复现一段脑活动，离解释一次主观体验还有多远？"
+    },
+    {
+      "title": "Why are we curious about some things and indifferent to others?",
+      "zh": "为什么我们对某些事物充满好奇，却对另一些事物漠不关心？",
+      "author": "Tommy Blanchard",
+      "source": "Psyche",
+      "published": "2025-12-09",
+      "level": "B2",
+      "minutes": "10–15",
+      "url": "https://psyche.co/ideas/why-are-we-curious-about-some-things-and-indifferent-to-others",
+      "lead": "We live surrounded by fascinating objects and phenomena that we barely understand. Yet we rarely feel compelled to investigate them, even when answers are readily available. Cognitive scientist Tommy Blanchard explores the psychological mechanisms behind our selective curiosity and the relationship between existing knowledge and the desire to learn.",
+      "note": "我们会为了弄清一个无关紧要的谜底追问很久，却很少想知道家里每天用的东西怎样运转。作者从认知心理学和动物实验谈起，追问已有的知识和接触问题的方式如何影响好奇心。"
+    },
+    {
+      "title": "How the world’s first electric grid was built",
+      "zh": "世界上第一个电网是如何建成的？",
+      "author": "Alex Chalmers",
+      "source": "Works in Progress",
+      "published": "2026-03-19",
+      "level": "B2–C1",
+      "minutes": "20–30",
+      "url": "https://worksinprogress.co/issue/how-the-worlds-first-electric-grid-was-built/",
+      "lead": "Electricity was once supplied by a fragmented collection of small, independent generating systems. Transforming these isolated networks into reliable infrastructure required far more than advances in electrical engineering. Alex Chalmers examines the technological, economic and institutional challenges behind the emergence of the modern British electricity grid.",
+      "note": "1883 年，伦敦的一家画廊装上了发电机。从给一座建筑照明到让全国共享电力，工程师、企业和政府要怎样协调彼此的标准和利益？这段历史也为理解今天的数据中心和算力网络提供了一个视角。"
+    }
+  ]
+}
