@@ -1,0 +1,2 @@
+*.pdf binary
+pdfjs/*.js -text

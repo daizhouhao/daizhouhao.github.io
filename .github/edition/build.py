@@ -7,6 +7,7 @@ from html import escape as e
 from xml.etree import ElementTree as ET
 from email.utils import formatdate
 from calendar import timegm
+from magazine import publish
 
 base = Path(__file__).resolve().parents[2] / 'counterflow'
 host = 'https://daizhouhao.github.io/counterflow/'
@@ -56,6 +57,7 @@ def page(title, body, active, prefix, canonical):
 <link rel="canonical" href="{host}{canonical}">
 <link rel="icon" href="{prefix}mark.svg">
 <link rel="stylesheet" href="{prefix}style.css">
+<link rel="stylesheet" href="{prefix}reader.css">
 <link rel="alternate" type="application/rss+xml" title="逆流 · 每日选读" href="{prefix}rss.xml">
 <script defer src="{prefix}app.js"></script></head>
 <body><header><div class="wrap top">
@@ -89,7 +91,35 @@ def render(d, number, p, previous):
 <button class="save" aria-label="收藏《{title}》" title="收藏" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M6 4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17l-6-4-6 4Z"/></svg></button>
 </article>'''
     prev = f'<a href="{p}{previous}/index.html">← 上一期</a>' if previous else '<span>创刊号</span>'
+    pdf = f'{p}{day}/issue.pdf'
     return page(day+' · '+d['title'], f'''
+<div class="edition"><div class="editionBar">
+<a href="{p}{day}/" title="本期永久链接">第 {number:03} 期　{day}</a>
+<div><a id="pdf" href="{pdf}" target="_blank" rel="noopener">打开 PDF ↗</a>
+<a download="逆流-{day}.pdf" href="{pdf}">下载</a>
+<button id="mode" hidden>文字版</button></div></div>
+<section id="reader" aria-label="在线阅读" hidden>
+<div class="shelf">
+<h2>{e(d['title'])}</h2>
+<div class="chapters"><a href="#cover">封面</a><a href="#contents">本期目录</a>
+{toc}<a href="#end">本周专题与今日一问</a></div>
+<div class="fine">{prev}<a href="{p}archive.html">全部往期 →</a></div>
+</div>
+<div class="desk">
+<div class="controls"><button id="back" aria-label="上一页">‹</button>
+<select id="jump" aria-label="跳转到指定页面"></select>
+<span id="folio" aria-live="polite"></span>
+<button id="forward" aria-label="下一页">›</button>
+<button id="zoom" aria-pressed="false">放大</button>
+<button id="keep" hidden aria-pressed="false">收藏</button></div>
+<div id="sheet"><div id="paper">正在排版…</div></div>
+<div id="sources"></div>
+</div>
+</section>
+<p id="notice" hidden>在线翻页暂不可用。可打开上方 PDF，或继续阅读文字版。</p>
+</div>
+<script type="module" src="{p}reader.js"></script>
+<div id="textIssue">
 <section class="hero"><div id="date">{label}</div>
 <h1>今天，读点别的。</h1><p>第 {number:03} 期　/　{e(d['title'])}</p></section>
 <div class="columns"><section>
@@ -100,7 +130,7 @@ def render(d, number, p, previous):
 </section><aside><div class="pick"><h3>如果只读一篇</h3>
 <a href="#p{d['pick']}">{e(d['items'][d['pick']-1]['title'])} ↓</a><p>{e(d['intro'])}</p></div>
 <div class="toc"><h3>本期目录</h3>{toc}</div><div class="series"><h3>本周专题</h3>{e(d['series'])}</div>
-</aside></div>''','issue',p,day+'/')
+</aside></div></div>''','issue',p,day+'/')
 
 
 def build():
@@ -110,6 +140,7 @@ def build():
         check(d,f.stem)
         issues.append(d)
     valid(issues,'no issues')
+    publish(issues,base)
     channel = ET.Element('rss', version='2.0')
     ch = ET.SubElement(channel, 'channel')
     for tag, value in [('title','逆流 · 每日选读'),('link',host),('description','从陌生的生活和重要的变化里读懂世界。')]:
@@ -125,6 +156,8 @@ def build():
         cards+=f'<a class="card" href="{day}/index.html"><time>{day}　/　第 {i+1:03} 期</time><h2>{e(d["title"])} →</h2><p>{e(titles)}</p></a>'
         if i>=len(issues)-30:
             item=ET.SubElement(ch,'item')
+            ET.SubElement(item,'enclosure',url=host+day+'/issue.pdf',
+                          length=str((base/day/'issue.pdf').stat().st_size),type='application/pdf')
             for tag, value in [('title',day+' · '+d['title']),('link',host+day+'/'),('guid',host+day+'/'),
                                ('pubDate',formatdate(timegm(date.fromisoformat(day).timetuple()),usegmt=True)),
                                ('description',e(titles))]:

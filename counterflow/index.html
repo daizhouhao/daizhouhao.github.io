@@ -6,6 +6,7 @@
 <link rel="canonical" href="https://daizhouhao.github.io/counterflow/2027-01-01/">
 <link rel="icon" href="mark.svg">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="reader.css">
 <link rel="alternate" type="application/rss+xml" title="逆流 · 每日选读" href="rss.xml">
 <script defer src="app.js"></script></head>
 <body><header><div class="wrap top">
@@ -16,6 +17,33 @@
 <a class="outline" href="rss.xml" title="复制链接到 RSS 阅读器订阅"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4a16 16 0 0 1 16 16M4 11a9 9 0 0 1 9 9"/><circle cx="5" cy="19" r="1.5" fill="currentColor"/></svg> RSS</a>
 </div></header>
 <main class="wrap">
+<div class="edition"><div class="editionBar">
+<a href="2027-01-01/" title="本期永久链接">第 003 期　2027-01-01</a>
+<div><a id="pdf" href="2027-01-01/issue.pdf" target="_blank" rel="noopener">打开 PDF ↗</a>
+<a download="逆流-2027-01-01.pdf" href="2027-01-01/issue.pdf">下载</a>
+<button id="mode" hidden>文字版</button></div></div>
+<section id="reader" aria-label="在线阅读" hidden>
+<div class="shelf">
+<h2>没听见的钟声，车间里的朗读者</h2>
+<div class="chapters"><a href="#cover">封面</a><a href="#contents">本期目录</a>
+<a href="#p1"><span>01</span>澳门店门口的一块招牌，牵动多少个部门？</a><a href="#p2"><span>02</span>暴雨过后，浑水能从清水下面穿过去吗？</a><a href="#p3"><span>03</span>钟声快敲完了，主持人怎么才喊开始？</a><a href="#p4"><span>04</span>谁给一车间的人读小说？</a><a href="#p5"><span>05</span>一张冰面上，同时发生了多少件事？</a><a href="#end">本周专题与今日一问</a></div>
+<div class="fine"><a href="2026-12-31/index.html">← 上一期</a><a href="archive.html">全部往期 →</a></div>
+</div>
+<div class="desk">
+<div class="controls"><button id="back" aria-label="上一页">‹</button>
+<select id="jump" aria-label="跳转到指定页面"></select>
+<span id="folio" aria-live="polite"></span>
+<button id="forward" aria-label="下一页">›</button>
+<button id="zoom" aria-pressed="false">放大</button>
+<button id="keep" hidden aria-pressed="false">收藏</button></div>
+<div id="sheet"><div id="paper">正在排版…</div></div>
+<div id="sources"></div>
+</div>
+</section>
+<p id="notice" hidden>在线翻页暂不可用。可打开上方 PDF，或继续阅读文字版。</p>
+</div>
+<script type="module" src="reader.js"></script>
+<div id="textIssue">
 <section class="hero"><div id="date">2027 年 1 月 1 日　星期五</div>
 <h1>今天，读点别的。</h1><p>第 003 期　/　没听见的钟声，车间里的朗读者</p></section>
 <div class="columns"><section>
@@ -51,7 +79,7 @@
 </section><aside><div class="pick"><h3>如果只读一篇</h3>
 <a href="#p4">谁给一车间的人读小说？ ↓</a><p>今天只读一篇的话，我选《谁给一车间的人读小说？》。一座工厂的钟声管着街坊几点出门，楼上还有另一个声音，让人惦记书里的角色明天会怎么样。</p></div>
 <div class="toc"><h3>本期目录</h3><a href="#p1"><span>01</span>澳门店门口的一块招牌，牵动多少个部门？</a><a href="#p2"><span>02</span>暴雨过后，浑水能从清水下面穿过去吗？</a><a href="#p3"><span>03</span>钟声快敲完了，主持人怎么才喊开始？</a><a href="#p4"><span>04</span>谁给一车间的人读小说？</a><a href="#p5"><span>05</span>一张冰面上，同时发生了多少件事？</a></div><div class="series"><h3>本周专题</h3>一座城市的水从哪里来？第 3 天，追踪暴雨后水库里的浑水。下一篇到净水厂，看细小得难以沉降的颗粒怎样聚成一团。</div>
-</aside></div></main>
+</aside></div></div></main>
 <dialog><div class="line"><h2>我的收藏</h2><button id="close" aria-label="关闭">×</button></div>
 <p>收藏只保存在当前浏览器。</p><div id="saved"></div></dialog>
 <footer class="wrap"><span>逆流　 /　 每日选读</span><span>由 AI 选编 · 点击来源查阅原文</span></footer></body></html>

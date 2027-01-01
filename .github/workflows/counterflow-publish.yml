@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - 'counterflow/issues/*.json'
+      - '.github/edition/*.py'
       - '.github/edition/cloud-check.json'
       - '.github/workflows/counterflow-publish.yml'
   workflow_dispatch:
@@ -25,6 +26,9 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
       - name: Build and verify only the latest issue
         id: render
         env:
@@ -37,8 +41,13 @@ jobs:
             exit 0
           fi
           test "$(ls counterflow/issues/*.json | sort | tail -1)" = "counterflow/issues/$day.json"
-          python3 -I .github/edition/build.py
-          git add -- "counterflow/$day/index.html" counterflow/index.html counterflow/archive.html counterflow/rss.xml
+          python3 -m pip install reportlab==4.4.9 fonttools==4.61.0 Pillow==12.0.0 pypdf==6.6.0
+          if [[ -f counterflow/$day/issue.pdf && "$GITHUB_EVENT_NAME" != schedule ]]; then
+            # Exercise the full font and illustration pipeline without replacing the archive.
+            python3 -B .github/edition/proof.py "counterflow/issues/$day.json"
+          fi
+          python3 -B .github/edition/build.py
+          git add -- "counterflow/$day/index.html" "counterflow/$day/issue.pdf" counterflow/index.html counterflow/archive.html counterflow/rss.xml
           git diff --cached --check
           git diff --exit-code -- counterflow/
           test -z "$(git ls-files --others --exclude-standard -- counterflow/)"
@@ -58,7 +67,7 @@ jobs:
           set -euo pipefail
           site=https://daizhouhao.github.io/counterflow
           verify() {
-            for path in index.html "$DAY/index.html" archive.html rss.xml; do
+            for path in index.html "$DAY/index.html" "$DAY/issue.pdf" archive.html rss.xml; do
               curl -fsSL --max-time 15 "$site/$path?rev=$(git rev-parse --short HEAD)" -o "$RUNNER_TEMP/live" || return 1
               cmp -s "counterflow/$path" "$RUNNER_TEMP/live" || return 1
             done
