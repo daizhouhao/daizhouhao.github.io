@@ -6,4 +6,4 @@
 
 每天只将经过公开审阅的一篇主读和两篇备选写入 `daily/issues/YYYY-MM-DD.json`，字段参考首期公开版。日期以原刊为准，文章发布日期或期号无从确认时使用“未标明”。不存放原始聊天、私人反馈、个性化称呼、任务标识或内部引用。使用已核实的 HTTPS 原文链接，导读保留英文和中文。
 
-在仓库根目录运行 `python .github/build_daily.py`，生成最新一期、日期固定页和往期目录。确认 diff 只包含新一期数据、日期页和两个入口，保留往期。
+在 main 分支新增一期 JSON 后，GitHub Actions 运行 `python .github/build_daily.py`，发布最新一期、日期固定页和往期目录，再比对线上三个页面。已存在的往期网页原样保留。手动重试可在 Actions 中运行 Publish The Curious Mind。

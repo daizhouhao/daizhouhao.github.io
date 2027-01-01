@@ -60,6 +60,7 @@ def render(issue, prefix):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{d['theme']} · The Curious Mind · {d['date']}</title>
+<meta name="description" content="{d['intro']}">
 <link rel="canonical" href="https://daizhouhao.github.io/daily/{d['date']}/">
 <link rel="stylesheet" href="{prefix}../style.css">
 <link rel="stylesheet" href="{prefix}reading.css">
@@ -84,10 +85,14 @@ def write(path, content):
 
 
 issues = [read(p) for p in sorted((root / 'issues').glob('*.json'), reverse=True)]
+if not issues:
+    raise ValueError("No issues to publish")
 links = []
 for data in issues:
     day = data['date']
-    write(root / day / "index.html", render(data, '../'))
+    page = root / day / "index.html"
+    if data is issues[0] or not page.exists():
+        write(page, render(data, '../'))
     links.append(f'<a href="./{day}/"><div><p>{day}</p><h2>{escape(data["theme"])}</h2></div></a>')
 write(root / 'index.html', render(issues[0], './'))
 write(root / 'archive.html', f"""<!doctype html>
