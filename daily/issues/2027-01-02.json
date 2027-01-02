@@ -1,0 +1,45 @@
+{
+  "date": "2027-01-02",
+  "volume": "039",
+  "theme": "在复杂性中寻找秩序",
+  "english": "Finding Order in Complexity",
+  "intro": "本期从湍流中的数学规律出发，延伸到反直觉的学习策略，再回看美国寄宿公寓如何影响城市流动与住房机会。",
+  "articles": [
+    {
+      "title": "Mathematicians Prove Universal Law of Turbulence",
+      "zh": "数学家证明湍流中的普遍规律",
+      "author": "Kevin Hartnett",
+      "source": "Quanta Magazine",
+      "published": "2020-02-04",
+      "level": "C1",
+      "minutes": "15–25",
+      "url": "https://www.quantamagazine.org/mathematicians-prove-universal-law-of-turbulence-20200204/",
+      "lead": "From swirling rivers to the mixing of substances in the ocean, turbulence appears to defy mathematical description. Yet beneath its seemingly chaotic behaviour, scientists have long suspected the existence of universal patterns. Kevin Hartnett explores how three mathematicians approached a decades-old problem using an unexpected mathematical framework.",
+      "note": "文章介绍数学家如何在随机性框架下证明 Batchelor 定律，将湍流、被动标量混合与严格数学证明联系起来。它也提醒我们：对复杂自然现象的理解，未必始于完整描述每一个细节，而可能始于找出跨尺度仍然成立的统计规律。"
+    },
+    {
+      "title": "The ‘secret strategy’ that could boost your ability to learn",
+      "zh": "一种可能增强学习能力的反直觉策略",
+      "author": "Ajdina Halilovic",
+      "source": "Psyche",
+      "published": "2024-11-15",
+      "level": "B2",
+      "minutes": "10–15",
+      "url": "https://psyche.co/ideas/the-secret-strategy-that-could-boost-your-ability-to-learn",
+      "lead": "Imagine taking an examination on a subject you have never studied. You would probably make numerous mistakes, and the exercise might seem entirely pointless. But researchers in cognitive psychology have been investigating whether such experiences can fundamentally change the way we acquire new knowledge.",
+      "note": "文章考察“预先测试”如何通过激活好奇心、集中注意力和暴露知识空缺来改善后续学习。它把实验心理学证据与具体学习策略连接起来，也适合思考犯错、提问和真正理解之间的关系。"
+    },
+    {
+      "title": "The fall and rise of the American boarding house",
+      "zh": "美国寄宿公寓的衰落与复兴",
+      "author": "Virginia Postrel",
+      "source": "Works in Progress",
+      "published": "2026-12-21",
+      "level": "B2–C1",
+      "minutes": "25–35",
+      "url": "https://worksinprogress.co/issue/the-fall-and-rise-of-the-american-boarding-house/",
+      "lead": "Moving to a prosperous city was once made easier by an institution that has largely disappeared from modern American life: the boarding house. Beginning with her own family history, Virginia Postrel explores how changing social expectations, housing regulations and technological developments have transformed the relationship between accommodation and economic opportunity.",
+      "note": "文章从美国寄宿公寓的历史出发，讨论住房供给、城市人口流动、社会规范与法律制度如何共同塑造居住方式。它提出一个值得延伸的问题：住房不仅是个人消费或资产，也可能是城市吸引人才、促进社会流动的基础设施。"
+    }
+  ]
+}
